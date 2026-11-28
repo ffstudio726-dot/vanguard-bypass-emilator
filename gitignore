@@ -1,0 +1,35 @@
+# Build outputs
+*.sys
+*.pdb
+*.obj
+*.lib
+*.exp
+*.ilk
+*.map
+x64/
+Debug/
+Release/
+
+# Certificates — never commit private keys
+*.pvk
+*.pfx
+*.cer
+
+# VS artifacts
+.vs/
+*.user
+*.suo
+*.ncb
+*.sdf
+*.opensdf
+*.vcxproj.filters
+ipch/
+
+# WDK artifacts
+*.log
+buildchk.*
+buildfre.*
+
+# OS
+Thumbs.db
+.DS_Store
